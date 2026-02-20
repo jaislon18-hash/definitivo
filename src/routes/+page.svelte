@@ -7,7 +7,7 @@
   
     const projects = [
       { number: "01", title: "Enterprise Dashboard", year: "2024" },
-      { number: "02", title: "SaaS Platform", year: "2023" }
+      { number: "02", title: "SaaS Platform", year: "2025" }
     ];
   
     const skills = [
@@ -15,8 +15,9 @@
       "React",
       "Angular",
       "Node.js",
+      "Express",
       "REST APIs",
-      "Performance"
+      "mySQL",
     ];
   </script>
   
@@ -29,7 +30,7 @@
     }
   
     .container {
-      min-height: 100vh;
+      min-height: 90vh;
       padding: 3rem 5rem;
       display: flex;
       flex-direction: column;
@@ -198,6 +199,8 @@
         text-align: center;
       }
     }
+
+    
   </style>
   
   <div class="container" in:fade>
@@ -212,8 +215,9 @@
         </div>
   
         <div class="buttons">
-          <a href="mailto:seuemail@email.com" class="btn">Email</a>
-          <a href="https://github.com/jaislon" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
+          <a href="mailto:jaislon18@gmail.com" class="btn">Email</a>
+          <a href="https://github.com/dashboard" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
+          <a href="https://www.linkedin.com/in/jaislon-1-598260394/" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn</a>
         </div>
       </div>
   
