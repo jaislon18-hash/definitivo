@@ -6,16 +6,8 @@
     const title = "FRONT-END DEVELOPER";
   
     const projects = [
-      {
-        number: "01",
-        title: "Enterprise Dashboard",
-        year: "2024"
-      },
-      {
-        number: "02",
-        title: "SaaS Platform",
-        year: "2025"
-      }
+      { number: "01", title: "Enterprise Dashboard", year: "2024" },
+      { number: "02", title: "SaaS Platform", year: "2023" }
     ];
   
     const skills = [
@@ -23,9 +15,8 @@
       "React",
       "Angular",
       "Node.js",
-      "Express",
       "REST APIs",
-      "MySQL",
+      "Performance"
     ];
   </script>
   
@@ -35,11 +26,10 @@
       font-family: 'Inter', sans-serif;
       background: #000000;
       color: #ffffff;
-      overflow: hidden;
     }
   
     .container {
-      height: 90vh;
+      min-height: 100vh;
       padding: 3rem 5rem;
       display: flex;
       flex-direction: column;
@@ -50,6 +40,7 @@
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
+      gap: 4rem;
     }
   
     .left h1 {
@@ -76,6 +67,9 @@
   
     .buttons {
       margin-top: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
     }
   
     .btn {
@@ -83,9 +77,10 @@
       border: 1px solid #fff;
       background: transparent;
       color: #fff;
-      margin-right: 1rem;
       cursor: pointer;
       transition: 0.3s;
+      text-decoration: none;
+      display: inline-block;
     }
   
     .btn:hover {
@@ -98,7 +93,7 @@
     }
   
     .section-title {
-      font-size: 1.2rem;
+      font-size: 1rem;
       color: #666;
       margin-bottom: 1rem;
       text-transform: uppercase;
@@ -106,22 +101,22 @@
     }
   
     .project-item {
-      margin-bottom: 1rem;
-      font-size: 1rem;
+      margin-bottom: 0.8rem;
+      font-size: 0.95rem;
     }
   
     .skills {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.8rem;
+      gap: 0.6rem;
       justify-content: flex-end;
       margin-top: 1rem;
     }
   
     .skill {
       border: 1px solid #222;
-      padding: 0.5rem 1rem;
-      font-size: 0.8rem;
+      padding: 0.4rem 0.9rem;
+      font-size: 0.75rem;
       transition: 0.3s;
     }
   
@@ -134,6 +129,74 @@
       justify-content: space-between;
       font-size: 0.8rem;
       color: #555;
+      margin-top: 3rem;
+    }
+  
+    /* ===== RESPONSIVIDADE ===== */
+    @media (max-width: 1024px) {
+      .container {
+        padding: 2rem 3rem;
+      }
+  
+      .left h1 {
+        font-size: 3.5rem;
+      }
+  
+      .left h2 {
+        font-size: 3rem;
+      }
+    }
+  
+    @media (max-width: 768px) {
+      .top {
+        flex-direction: column;
+        gap: 3rem;
+      }
+  
+      .right {
+        text-align: left;
+      }
+  
+      .skills {
+        justify-content: flex-start;
+      }
+  
+      .left h1 {
+        font-size: 2.8rem;
+      }
+  
+      .left h2 {
+        font-size: 2.2rem;
+      }
+  
+      .container {
+        padding: 2rem;
+      }
+  
+      .bottom {
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: flex-start;
+      }
+    }
+  
+    @media (max-width: 480px) {
+      .left h1 {
+        font-size: 2.2rem;
+      }
+  
+      .left h2 {
+        font-size: 1.8rem;
+      }
+  
+      .description {
+        font-size: 0.9rem;
+      }
+  
+      .btn {
+        width: 100%;
+        text-align: center;
+      }
     }
   </style>
   
@@ -149,31 +212,8 @@
         </div>
   
         <div class="buttons">
-          <a 
-            href="mailto:jaislon18@gmail.com" 
-            class="btn"
-          >
-            Email
-          </a>
-  
-          <a 
-            href="https://github.com/dashboard" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            class="btn"
-          >
-            GitHub
-
-          </a>
-
-            <a 
-                href="https://www.linkedin.com/in/jaislon-1-598260394/" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                class="btn"
-            >
-                LinkedIn
-            </a>
+          <a href="mailto:seuemail@email.com" class="btn">Email</a>
+          <a href="https://github.com/jaislon" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
         </div>
       </div>
   
@@ -187,7 +227,7 @@
           {/each}
         </div>
   
-        <div style="margin-top:3rem;">
+        <div style="margin-top:2rem;">
           <div class="section-title">Skills</div>
           <div class="skills">
             {#each skills as skill}
@@ -203,4 +243,3 @@
       <div>Front-End Developer</div>
     </div>
   </div>
-  
